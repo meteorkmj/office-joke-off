@@ -15,9 +15,17 @@
 
 > I told my manager I was blocked, and he scheduled a meeting to discuss the blockage, which is how I learned that in this company, even the obstacles need a calendar invite.
 
+## Why this line
+
+The setup borrows the stand-up word "blocked", the turn escalates it
+into a meeting about the blockage itself, and the punchline lands on
+the calendar invite — every office worker has lived some version of
+a meeting scheduled to discuss why nothing is moving.
+
 ## Status
 
 Entry for the make.fun bounty linked above, by @meteorkmj.
+Drafted 2026-12-08, revised and packaged 2026-12-10.
 
 ## Local check
 
